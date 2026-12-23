@@ -1,0 +1,37 @@
+data,sinal,tipo,evento,horario,fonte,canal,canal_justificativa,canal_ambiguo
+2009-09-22,-1,rating,Moody's eleva para Baa3 (grau de investimento),,Trading Economics (histórico de ratings),rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2011-06-20,-1,rating,Moody's eleva para Baa2,,Trading Economics,rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2011-11-17,-1,rating,S&P eleva para BBB,,Trading Economics,rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2013-06-06,1,rating,S&P muda perspectiva para negativa (BBB),,Trading Economics,rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2014-03-24,1,rating,S&P rebaixa para BBB-,,Trading Economics,rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2014-11-11,1,fiscal,PLN 36/2014 enviado: governo abandona a meta de superávit de 2014,dia,Estado de Minas; IstoÉ Dinheiro (11/11/2014),financiamento,Revisão da meta do ano corrente,0
+2015-07-22,1,fiscal,"Meta de 2015 reduzida de 1,13% para 0,15% do PIB",após fechamento,Exame; Agência Brasil (22/07/2015),financiamento,Revisão da meta do ano corrente,0
+2015-07-28,1,rating,S&P muda perspectiva para negativa (BBB-),,Baguete/Estadão (10/09/2015),rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2015-08-11,1,rating,Moody's rebaixa para Baa3,após fechamento,Exame; Agência Brasil (11/08/2015),rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2015-08-31,1,fiscal,"PLOA 2016 enviado com déficit primário de R$ 30,5 bi",dia,Congresso em Foco; Estadão (31/08/2015),financiamento,Orçamento do ano seguinte com déficit; muda a necessidade projetada,1
+2015-09-09,1,rating,S&P rebaixa para BB+ (perda do grau de investimento),após fechamento,Agência Brasil (09/09/2015),rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2015-10-15,1,rating,Fitch rebaixa para BBB-,dia,Jornal Opção (15/10/2015),rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2015-12-16,1,rating,Fitch rebaixa para BB+ (perda do grau de investimento),dia,Agência Brasil (16/12/2015),rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2016-02-17,1,rating,S&P rebaixa para BB,após fechamento,Agência Brasil (17/02/2016),rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2016-02-24,1,rating,Moody's rebaixa para Ba2,manhã,Agência Brasil (24/02/2016),rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2016-05-05,1,rating,Fitch rebaixa para BB,após fechamento,Agência Brasil (05/05/2016),rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2016-05-20,1,fiscal,"Nova meta de 2016: déficit de até R$ 170,5 bi",noite (sexta),Agência Câmara (20/05/2016),financiamento,Revisão da meta do ano corrente,0
+2016-06-15,-1,fiscal,PEC do teto de gastos enviada ao Congresso,dia,Senado TD 217; EMI 83/2016,credibilidade,Regra fiscal futura; sem efeito sobre o resultado do ano,0
+2016-12-13,-1,fiscal,Senado aprova PEC do teto em segundo turno,dia,Agência Senado (13/12/2016),credibilidade,Regra fiscal futura; sem efeito sobre o resultado do ano,0
+2017-08-15,1,fiscal,Metas de 2017 e 2018 elevadas para déficit de R$ 159 bi,noite,Agência Brasil (15/08/2017),financiamento,Revisão das metas do ano corrente e do seguinte,0
+2018-01-11,1,rating,S&P rebaixa para BB-,,FXEmpire (histórico),rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2018-02-23,1,rating,Fitch rebaixa para BB-,,FXEmpire (histórico),rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2019-07-10,-1,fiscal,Câmara aprova texto-base da reforma da Previdência em 1º turno,noite,(data de conhecimento geral; não verificada nesta busca),credibilidade,Reforma com efeito de longo prazo,0
+2019-10-22,-1,fiscal,Senado aprova reforma da Previdência em 2º turno,noite,Agência Senado (22/10/2019),credibilidade,Reforma com efeito de longo prazo,0
+2021-10-21,1,fiscal,"Guedes pede licença para gastar acima do teto, secretários do Tesouro pedem demissão",dia,Sul21; Jornal Opção (21/10/2021),credibilidade,Sinaliza abandono da regra; valor definido depois (PEC dos precatórios),1
+2022-11-10,1,fiscal,"Falas de Lula sobre responsabilidade fiscal, dólar +4,1%",dia,InfoMoney (11/11/2022),credibilidade,Declarações; nenhuma medida,0
+2022-11-16,1,fiscal,Minuta da PEC da Transição entregue ao Congresso,noite,CNN Brasil; InfoMoney (16/11/2022),financiamento,Gasto fora do teto para o ano seguinte,0
+2023-03-30,-1,fiscal,Apresentação do novo arcabouço fiscal,dia,Money Times; Band (30/03/2023),credibilidade,Nova regra fiscal; sem efeito sobre o resultado do ano,0
+2023-07-26,-1,rating,Fitch eleva para BB,manhã,BP Money,rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2023-12-19,-1,rating,S&P eleva para BB,,XP; B3 Bora Investir,rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2024-04-15,1,fiscal,"PLDO 2025 reduz metas de 2025 (0,5% para 0) e 2026",dia,Agência Câmara; CNN (15/04/2024),financiamento,Revisão das metas dos anos seguintes,0
+2024-05-01,-1,rating,Moody's muda perspectiva para positiva (Ba2),,Trading Economics,rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2024-10-01,-1,rating,Moody's eleva para Ba1,,Trading Economics; B3 Bora Investir,rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
+2024-11-27,1,fiscal,Pacote de corte de gastos com isenção de IR até R$ 5 mil,noite (vazamento durante o dia),Correio Braziliense; Money Times (27/11/2024),credibilidade,Pacote com cortes e renúncia futura; efeito líquido sobre o ano pequeno,1
+2025-05-22,1,fiscal,"Congelamento de R$ 31,3 bi e aumento do IOF (recuo parcial à noite)",após fechamento,Congresso em Foco; CNN (22-23/05/2025),financiamento,Contingenciamento e aumento de imposto no ano corrente,1
+2025-05-30,1,rating,Moody's muda perspectiva de positiva para estável (Ba1),,Trading Economics,rating,Mudança de rating ou perspectiva; sem efeito sobre o orçamento,0
